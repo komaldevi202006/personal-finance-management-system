@@ -63,7 +63,7 @@ Personal-Finance-Manager/
 1. **Clone the repository**
 
    ```bash
-    git clone https://github.com/RabiyaMalik242/Personal-Finance-Management-System.git
+    git clone https://github.com/komaldevi202006/personal-finance-management-system.git
     cd Personal-Finance-Manager
    ```
 
@@ -81,26 +81,24 @@ Personal-Finance-Manager/
    ```
 
    
-4. **Set up SQL Server Database**
+4. Set up MySQL Database
 
-   * Install SQL Server Express
+Install XAMPP and start Apache and MySQL
+Open browser and go to: http://localhost/phpmyadmin
 
-   * Install ODBC Driver 18 for SQL Server
-
-   * Create a database named:
-
-   ```bash
-   CREATE DATABASE FinanceDB;
+Create a new database named:
+financedb
+   
    ```
 
    Tables are created automatically when the application runs for the first time.
 
 5. **Update database connection (if needed)**
 
-   In `database.py`, update the connection string if your SQL Server instance name is different:
-
-   ```bash
-   SERVER=YOUR_SERVER_NAME\SQLEXPRESS
+   host="localhost"
+   user="root"
+   password=""       # XAMPP default is blank
+   database="financedb"
    ```
 
 6. **Run the application**
